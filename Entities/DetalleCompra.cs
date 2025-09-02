@@ -12,11 +12,11 @@ namespace Domain.Entities
         public int Cantidad { get; set; }
         public decimal PrecioUnitario { get; set; }
 
-        // FK Compra
+   
         public int CompraId { get; set; }
         public Compra Compra { get; set; } = null!;
 
-        // FK Producto
+        
         public int ProductoId { get; set; }
         public Producto Producto { get; set; } = null!;
     }

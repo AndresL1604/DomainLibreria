@@ -10,13 +10,12 @@ namespace Domain.Entities
     {
         public int Id { get; set; }
         public string Nombre { get; set; } = null!;
-        public string Categoria { get; set; } = null!; // Ej: "Libro", "Útil escolar"
+        public string Categoria { get; set; } = null!; 
         public decimal Precio { get; set; }
         public int Stock { get; set; }
-        public int StockMinimo { get; set; } // para alertas
+        public int StockMinimo { get; set; } 
         public string? Descripcion { get; set; }
 
-        // Relaciones
         public ICollection<DetalleVenta> DetallesVenta { get; set; } = new List<DetalleVenta>();
         public ICollection<DetalleCompra> DetallesCompra { get; set; } = new List<DetalleCompra>();
     }

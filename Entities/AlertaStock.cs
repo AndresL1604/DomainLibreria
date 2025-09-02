@@ -12,7 +12,7 @@ namespace Domain.Entities
         public DateTime Fecha { get; set; }
         public string Mensaje { get; set; } = null!;
 
-        // FK Producto
+        
         public int ProductoId { get; set; }
         public Producto Producto { get; set; } = null!;
     }

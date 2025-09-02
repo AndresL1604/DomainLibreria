@@ -12,11 +12,10 @@ namespace Domain.Entities
         public DateTime Fecha { get; set; }
         public decimal Total { get; set; }
 
-        // FK Proveedor
+       
         public int ProveedorId { get; set; }
         public Proveedor Proveedor { get; set; } = null!;
 
-        // Relaciones
         public ICollection<DetalleCompra> Detalles { get; set; } = new List<DetalleCompra>();
     }
 }

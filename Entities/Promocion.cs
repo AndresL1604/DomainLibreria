@@ -10,11 +10,10 @@ namespace Domain.Entities
     {
         public int Id { get; set; }
         public string Nombre { get; set; } = null!;
-        public decimal Descuento { get; set; } // Ej: 0.15 = 15% de descuento
+        public decimal Descuento { get; set; } 
         public DateTime FechaInicio { get; set; }
         public DateTime FechaFin { get; set; }
 
-        // FK Producto (si la promo es por producto)
         public int? ProductoId { get; set; }
         public Producto? Producto { get; set; }
     }
